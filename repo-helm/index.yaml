@@ -2,11 +2,11 @@ apiVersion: v1
 entries:
   kube-ecr-secrets-operator:
   - apiVersion: v2
-    appVersion: 0.2.14
-    created: "2026-11-23T22:14:21.439441171Z"
+    appVersion: 0.2.15
+    created: "2026-12-08T14:53:16.777072399Z"
     description: Kubernetes Operator for managing AWS ECR (Elastic Container Registry)
       secrets cluster wide.
-    digest: 41a13bf8c847a3fe1307584b58a3ea16ff1eec6f063563811b229c36da45898c
+    digest: b29778db8f80fe11f566740670f27daa481d77158b670b3deeba969bc875cc41
     home: https://github.com/zak905/kube-ecr-secrets-operator
     keywords:
     - AWS
@@ -15,7 +15,7 @@ entries:
     name: kube-ecr-secrets-operator
     type: application
     urls:
-    - https://github.com/zak905/kube-ecr-secrets-operator/releases/download/chart-0.4.0-appVersion-0.2.14/kube-ecr-secrets-operator-0.4.0.tgz
+    - https://github.com/zak905/kube-ecr-secrets-operator/releases/download/chart-0.4.0-appVersion-0.2.15/kube-ecr-secrets-operator-0.4.0.tgz
     version: 0.4.0
   - apiVersion: v2
     appVersion: 0.2.7
@@ -127,4 +127,4 @@ entries:
     urls:
     - https://github.com/zak905/kube-ecr-secrets-operator/releases/download/chart-0.1.0-appVersion-0.1.0/kube-ecr-secrets-operator-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-23T22:14:21.43885847Z"
+generated: "2026-12-08T14:53:16.776522514Z"
